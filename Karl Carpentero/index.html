@@ -128,25 +128,50 @@
     </section>
 
     <!-- ==================== PROJECTS ==================== -->
-    <section class="section reveal" id="projects">
+  <section class="section reveal" id="projects">
       <div class="container">
         <h2 class="section-title">Featured projects</h2>
         <!-- EDIT: delete this note line when you're done -->
-        <p class="section-note">No projects added yet. Replace this sample block with your own, and copy it for each new project.</p>
+        <p class="section-note">Try the calculator below. To add another project, copy its &lt;article&gt; block.</p>
         <div class="project-list">
 
           <!-- PROJECT. To add more, copy everything from <article> to </article>. To remove, delete the block. -->
           <article class="project">
-            <!-- EDIT IMAGE: upload a screenshot to assets/images/ (e.g. project-one.png),
-                 then change src below. Update alt to describe the screenshot.
-                 Best size: about 1280 x 800 pixels, under 200 KB. -->
-            <img class="project-img" src="....." alt="Screenshot of my project (replace me)" width="640" height="400" loading="lazy">
+            <!-- LIVE DEMO: this is a working calculator, so there is no screenshot.
+                 For a normal project, replace this whole <div class="project-demo"> with:
+                 <img class="project-img" src="assets/images/your-image.png" alt="Describe the screenshot" width="640" height="400" loading="lazy"> -->
+            <div class="project-demo">
+              <div class="calc" id="calc" role="group" aria-label="Calculator demo">
+                <p class="calc-history" aria-hidden="true"></p>
+                <output class="calc-display" aria-live="polite">0</output>
+                <div class="calc-keys">
+                  <button type="button" class="key key-fn" data-key="C" aria-label="Clear">C</button>
+                  <button type="button" class="key key-fn" data-key="back" aria-label="Backspace">&#9003;</button>
+                  <button type="button" class="key key-op" data-key="/" aria-label="Divide">&divide;</button>
+                  <button type="button" class="key key-op" data-key="*" aria-label="Multiply">&times;</button>
+                  <button type="button" class="key" data-key="7">7</button>
+                  <button type="button" class="key" data-key="8">8</button>
+                  <button type="button" class="key" data-key="9">9</button>
+                  <button type="button" class="key key-op" data-key="-" aria-label="Subtract">&minus;</button>
+                  <button type="button" class="key" data-key="4">4</button>
+                  <button type="button" class="key" data-key="5">5</button>
+                  <button type="button" class="key" data-key="6">6</button>
+                  <button type="button" class="key key-op" data-key="+" aria-label="Add">+</button>
+                  <button type="button" class="key" data-key="1">1</button>
+                  <button type="button" class="key" data-key="2">2</button>
+                  <button type="button" class="key" data-key="3">3</button>
+                  <button type="button" class="key key-eq" data-key="=" aria-label="Equals">=</button>
+                  <button type="button" class="key key-zero" data-key="0">0</button>
+                  <button type="button" class="key" data-key="." aria-label="Decimal point">.</button>
+                </div>
+              </div>
+            </div>
             <div class="project-body">
-              <h3>[Project title]</h3>
-              <p>[Short description of what the project is.]</p>
-              <dl class="project-meta">
-                <div><dt>Purpose</dt><dd>[The problem it solves or what you wanted to learn.]</dd></div>
-                <div><dt>My contribution</dt><dd>[What you personally built or decided.]</dd></div>
+              <!-- EDIT: project name and description. Describe YOUR version of the calculator -->
+              <h3>Calculator</h3>
+              <p>A basic calculator for addition, subtraction, multiplication, and division. Try it right here.</p>
+                <div><dt>Purpose</dt><dd>Just to comply</dd></div>
+                <div><dt>My contribution</dt><dd>Calculator as first project</dd></div>
               </dl>
               <!-- EDIT: technologies used, e.g. <li>HTML</li><li>Python</li> -->
               <ul class="tags"><li class="placeholder">Technology</li></ul>
